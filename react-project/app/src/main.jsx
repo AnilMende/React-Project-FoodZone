@@ -14,6 +14,7 @@ const GlobaStyle = createGlobalStyle`
     background-color: #393939;
     color: white;
     min-height: 100vh;
+    font-family: "Inter";
   }
 `
 ReactDOM.createRoot(document.getElementById("root")).render(
